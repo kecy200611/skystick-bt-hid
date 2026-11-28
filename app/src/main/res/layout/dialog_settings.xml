@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDeadzoneLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="中心死區 (Deadzone): 3%"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/sbDeadzone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="20"
+            android:progress="3" />
+
+        <TextView
+            android:id="@+id/tvExpoLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="靈敏度指數曲線 (Expo): 35%"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/sbExpo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="80"
+            android:progress="35" />
+
+        <TextView
+            android:id="@+id/tvMaxRollLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="滾轉滿舵角度 (Max Roll): 40°"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/sbMaxRoll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="60"
+            android:progress="25" />
+
+        <TextView
+            android:id="@+id/tvMaxPitchLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="俯仰滿舵角度 (Max Pitch): 35°"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/sbMaxPitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="60"
+            android:progress="20" />
+
+        <CheckBox
+            android:id="@+id/cbRollModeFlat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="使用水平機翼傾斜滾轉（未勾選則為方向盤式握持滾轉）" />
+
+        <CheckBox
+            android:id="@+id/cbInvertPitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="反轉俯仰軸 (Invert Pitch Y)" />
+
+        <CheckBox
+            android:id="@+id/cbInvertRoll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="反轉滾轉軸 (Invert Roll X)" />
+
+        <CheckBox
+            android:id="@+id/cbInvertThrottle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="反轉油門軸 (Invert Throttle Z)" />
+
+        <CheckBox
+            android:id="@+id/cbHighRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="100Hz 極速回報模式（預設 85Hz 穩定模式）" />
+
+    </LinearLayout>
+</ScrollView>

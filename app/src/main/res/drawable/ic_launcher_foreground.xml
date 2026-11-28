@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- HUD Circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24A30,30 0,1 1,53.9 24Z"
+        android:strokeWidth="3"
+        android:strokeColor="#00E5FF" />
+    <!-- Fighter Jet Silhouette -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,28 L59,46 L78,56 L78,61 L59,56 L58,70 L66,76 L66,80 L54,77 L42,80 L42,76 L50,70 L49,56 L30,61 L30,56 L49,46 Z" />
+</vector>

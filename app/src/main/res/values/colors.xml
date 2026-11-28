@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cockpit_bg">#080D14</color>
+    <color name="panel_bg">#101822</color>
+    <color name="panel_stroke">#223244</color>
+    <color name="hud_green">#00E676</color>
+    <color name="hud_cyan">#00E5FF</color>
+    <color name="hud_amber">#FFB300</color>
+    <color name="hud_red">#FF5252</color>
+    <color name="text_primary">#ECEFF1</color>
+    <color name="text_secondary">#90A4AE</color>
+    <color name="btn_normal">#182432</color>
+    <color name="btn_pressed">#004D40</color>
+</resources>
